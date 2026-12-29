@@ -54,11 +54,11 @@ class LLMClassification(BaseModel):
 
     @model_validator(mode='after')
     def unknown_needs_low_confidance(self)-> Self:
-        if self.label == 'unknow' and self.confidance > 0.5:
-            raise ValueError(" 'unknow' must have low confidance")
+        if self.label == 'unknown' and self.confidance > 0.5:
+            raise ValueError(" 'unknown' must have low confidance")
         return self
 
-modelclass = LLMClassification(lable='unknow',confidance='0.6',reasoning='best one')
+modelclass = LLMClassification(lable='unknown',confidance='0.6',reasoning='best one')
 
 def test_empty_title_reject():
     with pytest.raises(ValidationError) as exc_info:
