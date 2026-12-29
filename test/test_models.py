@@ -1,5 +1,6 @@
-from pydantic import ValidationError
 import pytest
+from pydantic import ValidationError
+
 
 @pytest.mark.parametrize(
     "field, bad_value",

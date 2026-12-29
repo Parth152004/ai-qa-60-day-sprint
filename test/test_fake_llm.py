@@ -1,7 +1,10 @@
 import asyncio
 import logging
+
 import pytest
-from aiqa.fake_llm import  classify, classify_many, classify_with_timeout
+
+from aiqa.fake_llm import classify, classify_many, classify_with_timeout
+
 
 async def test_single_call_returns_label(valid_ticket):
     result = await classify(valid_ticket)

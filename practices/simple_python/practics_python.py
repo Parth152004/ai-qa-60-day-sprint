@@ -1,4 +1,5 @@
-from abc import ABC,abstractmethod
+from abc import ABC, abstractmethod
+
 
 class Candidate:
     def __init__(self,roll_no,name,marks,category,gender):
@@ -27,12 +28,12 @@ class WPSI_TO(GPRB):
 exam_list = [WPSI_TO()]
 candidate_list = [Candidate(101,'suresh',152,'open','male'),Candidate(102,'kumar',101.5,'open','male')]
 
-print(f'Following is exam list')
+print('Following is exam list')
 for exam in exam_list:
     print(f'{exam.name}')
     print('_-_-_-_-_-_-_-_-_-_-_\n')
     exam.exam_syllabus()
 
-print(f'\nfollowing is candidate list')
+print('\nfollowing is candidate list')
 for candidate in candidate_list:
     Candidate.print_candidate(candidate)

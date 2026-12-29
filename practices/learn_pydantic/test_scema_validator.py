@@ -1,8 +1,9 @@
 from datetime import datetime
 from enum import Enum
-from pydantic import BaseModel, Field
 from typing import Literal
-from datetime import datetime
+
+from pydantic import BaseModel, Field
+
 
 class category(str,Enum):
     BUG = 'BUG'

@@ -1,8 +1,8 @@
-from asyncio import timeout
-from aiqa.models import Ticket, LLMClassification
-import time
-import logging
 import asyncio
+import logging
+import time
+
+from aiqa.models import LLMClassification, Ticket
 
 logger = logging.getLogger(__name__)
 

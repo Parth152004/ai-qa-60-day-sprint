@@ -1,8 +1,9 @@
-from pydantic_core.core_schema import model_field
 from datetime import datetime
-from typing import Literal
-from pydantic import BaseModel, Field, field_validator, ValidationError, model_validator
 from enum import Enum
+from typing import Literal
+
+from pydantic import BaseModel, Field, field_validator, model_validator
+
 
 class Category(str, Enum):
     BUG = 'bug'

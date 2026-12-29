@@ -1,6 +1,8 @@
 import asyncio
 import time
-import pytest 
+
+import pytest
+
 
 async def fack_call(n:int) -> str:
     await asyncio.sleep(2)

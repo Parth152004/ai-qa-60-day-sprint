@@ -1,8 +1,14 @@
-import pytest
 from typing import Self
-from datetime import datetime
-from pydantic import BaseModel, PositiveInt, field_validator, Field, model_validator 
-from pydantic import ValidationError
+
+import pytest
+from pydantic import (
+    BaseModel,
+    Field,
+    ValidationError,
+    field_validator,
+    model_validator,
+)
+
 
 # example one 
 class User(BaseModel):
