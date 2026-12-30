@@ -2,6 +2,15 @@ import pytest
 
 from aiqa.models import Ticket
 
+@pytest.fixture
+def ticket():
+    return Ticket(
+        id=1,
+        title="Login fails",
+        body="Clicking login shows no error",
+        priority="high",
+        category="bug",
+    )
 
 @pytest.fixture
 def ticket_factory():
@@ -20,4 +29,4 @@ def ticket_factory():
 
 @pytest.fixture
 def valid_ticket(ticket_factory):
-    return ticket_factory()
+    return ticket_factory(title="Login Fails")

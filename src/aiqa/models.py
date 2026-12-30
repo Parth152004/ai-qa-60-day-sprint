@@ -29,7 +29,7 @@ class Ticket(BaseModel):
         return v 
 
 class LLMClassification(BaseModel):
-    label : str
+    label : Literal["bug", "feature", "question"]
     confidence : float = Field(ge=0, le=1)
     reasoning : str
 
